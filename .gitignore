@@ -1,0 +1,6 @@
+# Release artifacts are published by GitHub Actions.
+# Keep local generated files out of manual commits unless intentionally needed.
+*.exe
+*.zip
+*.log
+
